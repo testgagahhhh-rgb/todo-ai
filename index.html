@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo</h1>
+
+    <form class="input-form" id="inputForm">
+      <input
+        type="text"
+        id="todoInput"
+        class="todo-input"
+        placeholder="タスクを追加..."
+        autocomplete="off"
+        maxlength="200"
+      >
+      <button type="submit" class="btn-add">追加</button>
+    </form>
+
+    <div class="list-wrapper" id="listWrapper">
+      <ul class="todo-list" id="todoList"></ul>
+
+      <div class="footer" id="footer">
+        <span class="count" id="count"></span>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="active">未完了</button>
+          <button class="filter-btn" data-filter="completed">完了済み</button>
+        </div>
+        <button class="btn-clear" id="btnClear">完了済みを削除</button>
+      </div>
+    </div>
+
+    <p class="hint">ダブルクリックで編集 &middot; Enter で確定 &middot; Escape でキャンセル</p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
